@@ -561,9 +561,9 @@
 
         const ILL_CHESS_3_MOVES = {
             sortVal: 8.08,
-            title: { hu: "Sakkállások 3 lépéspár után", en: "Chess positions after 3 moves" },
+            title: { hu: "Sakkjátszma-kezdetek 3 lépéspár után", en: "Chess move sequences after 3 moves" },
             badge: "$119\\,060\\,324$",
-            desc: { hu: "A lehetséges legális sakkállások pontos száma, miután mindkét játékos pontosan hármat lépett a kezdőállásból.", en: "The exact number of legal board positions after both players have made three full moves." }
+            desc: { hu: "A lehetséges legális lépéssorozatok pontos száma, miután mindkét játékos hármat lépett a kezdőállásból (transzpozíciókkal együtt).", en: "The exact number of legal move sequences after both players have made three full moves (counting transpositions)." }
         };
 
         const ILL_RETINA_RODS = {
@@ -930,6 +930,13 @@
             desc: { hu: "A Földön élő valamennyi élőlény sejtmagjaiban található összesített DNS-bázispárok száma.", en: "Total estimated DNA base pairs contained across all living organisms on Earth." }
         };
 
+        const ILL_GO_9X9 = {
+            sortVal: 38.02,
+            title: { hu: "9×9-es Go tábla szabályos állásai", en: "9×9 Go board positions" },
+            badge: "$1{,}04 \\cdot 10^{38}$",
+            desc: { hu: "A 81 kereszteződéses Go tábla szabályos pozícióinak pontos száma (John Tromp számítása alapján).", en: "Exact number of legal board positions on a 9×9 Go grid (computed by John Tromp)." }
+        };
+
         const ILL_AES_128 = {
             sortVal: 38.53,
             title: { hu: "AES-128 kriptográfiai kulcstér", en: "AES-128 key space" },
@@ -967,9 +974,9 @@
 
         const ILL_CHESS_LEGAL_POSITIONS = {
             sortVal: 44.68,
-            title: { hu: "Legális sakkállások pontos száma", en: "Exact legal chess positions" },
+            title: { hu: "Legális sakkállások becsült száma", en: "Estimated legal chess positions" },
             badge: "$4{,}8 \\cdot 10^{44}$",
-            desc: { hu: "A sakktáblán a játékszabályok szerint ténylegesen elérhető (legális) pozíciók pontos száma ($4{,}8 \\cdot 10^{44}$).", en: "Exact number of reachable, legal board positions in chess ($4.8 \\times 10^{44}$)." }
+            desc: { hu: "A sakktáblán a játékszabályok szerint ténylegesen elérhető (legális) pozíciók becsült száma.", en: "Estimated number of reachable, legal board positions in chess." }
         };
 
         const ILL_RUBIK_4X4 = {
@@ -977,13 +984,6 @@
             title: { hu: "4×4×4 Rubik-kocka (Rubik's Revenge)", en: "4×4×4 Rubik's Cube (Rubik's Revenge)" },
             badge: "$7{,}40 \\cdot 10^{45}$",
             desc: { hu: "A 4 rétegű Rubik-kocka lehetséges egyedi állásainak száma $7{,}4 \\cdot 10^{45}$-re ugrik.", en: "Unique state combinations for the 4-layer Rubik's Revenge: <b>$7.4 \\times 10^{45}$</b>." }
-        };
-
-        const ILL_CHESS_POSITIONS_UPPER = {
-            sortVal: 46.5,
-            title: { hu: "Szabályos sakkpozíciók felső határa", en: "Upper bound of legal chess states" },
-            badge: "$\\sim 10^{47}$",
-            desc: { hu: "A sakktáblán előforduló érvényes, szabályos táblaállások becsült felső elméleti korlátja.", en: "Estimated upper bound of valid board configurations in chess." }
         };
 
         const ILL_CONJECTURE_COUNTEREXAMPLE = {
@@ -1039,7 +1039,7 @@
             sortVal: 80.39,
             title: { hu: "13×13-as Go tábla állásai", en: "13×13 Go board positions" },
             badge: "$2{,}46 \\cdot 10^{80}$",
-            desc: { hu: "A 13×13-as Go tábla szabályos pozícióinak pontos száma (John Tromp számítása alapján): $2{,}46 \\cdot 10^{80}$.", en: "Exact number of legal board positions on a 13×13 Go board (by John Tromp): $2.46 \\times 10^{80}$." }
+            desc: { hu: "A 13×13-as Go tábla szabályos pozícióinak pontos száma (John Tromp számítása alapján).", en: "Exact number of legal board positions on a 13×13 Go board (by John Tromp)." }
         };
 
         const ILL_BOOK_OVERHANG_100 = {
@@ -1083,7 +1083,7 @@
             desc: { hu: "A kvantumtérelmélet által jósolt vákuumenergia-sűrűség és a megfigyelt érték közötti eltérés aránya. A fizika történetének legnagyobb tévedése (120 nagyságrend).", en: "The ratio between the predicted vacuum energy density and the observed value. The largest discrepancy in physics (120 orders of magnitude)." }
         };
 
-        const ILL_SHANNON_NUMBER = {
+        const ILL_CHESS_SHANNON_NUMBER = {
             sortVal: 120.0,
             title: { hu: "Shannon-szám (Sakk játékfa-komplexitás)", en: "Shannon number (Chess game tree)" },
             badge: "$\\sim 10^{120}$",
@@ -1105,10 +1105,17 @@
         };
 
         const ILL_GO_19X19 = {
-            sortVal: 170.3,
+            sortVal: 170.32,
             title: { hu: "19×19-es Go tábla szabályos állásai", en: "19×19 Go board positions" },
             badge: "$2{,}08 \\cdot 10^{170}$",
             desc: { hu: "A 361 kereszteződéses Go tábla pontos szabályos pozícióinak száma (Tromp-Taylor számlálás).", en: "Exact legal board positions on a 19×19 Go grid (Tromp-Taylor count)." }
+        };
+
+        const ILL_CARCASSONNE_GAMES = {
+            sortVal: 200,
+            title: { hu: "Lehetséges Carcassonne partik száma", en: "Possible Carcassonne games" },
+            badge: "$10^{200}$",
+            desc: { hu: "A kétszemélyes alapjáték összes elméletileg lehetséges játszmájának becsült száma (Faragó Csaba becslése).", en: "Estimated number of all theoretically possible two-player base-game matches (Csaba Faragó's estimate)." }
         };
 
         const ILL_RUBIK_8X8 = {
@@ -1153,6 +1160,13 @@
             desc: { hu: "A 10-rétegű Rubik-kocka lehetséges állásainak száma eléri az $1{,}28 \\cdot 10^{346}$-t.", en: "Unique states of the 10-layer Rubik's cube reach <b>$1.28 \\times 10^{346}$</b>." }
         };
 
+        const ILL_GO_ALLIS = {
+            sortVal: 360,
+            title: { hu: "A Go játékfa-komplexitása (Allis-becslés)", en: "Go game-tree complexity (Allis's estimate)" },
+            badge: "$10^{360}$",
+            desc: { hu: "A 19×19-es táblán játszott tipikus, értelmes Go-partik számának becslése a Shannon-szám mintájára (Victor Allis, 1994).", en: "Estimated number of typical, sensible Go games on a 19×19 board, modeled on the Shannon number (Victor Allis, 1994)." }
+        };
+
         const ILL_RUBIK_11X11 = {
             sortVal: 425.03,
             title: { hu: "11×11×11 Rubik-kocka", en: "11×11×11 Rubik's Cube" },
@@ -1193,13 +1207,6 @@
             title: { hu: "RSA-2048 kulcstér", en: "RSA-2048 key space" },
             badge: "$3{,}23 \\cdot 10^{616}$",
             desc: { hu: "A 2048 bites RSA titkosítás lehetséges kulcsainak száma ($2^{2048} \\approx 3{,}23 \\cdot 10^{616}$).", en: "Key space size for 2048-bit RSA encryption ($2^{2048}$)." }
-        };
-
-        const ILL_GO_GAMES_NUMBER = {
-            sortVal: 700.0,
-            title: { hu: "Lehetséges Go-játszmák száma", en: "Total possible Go games" },
-            badge: "$\\sim 10^{700}$",
-            desc: { hu: "Egy 19×19-es táblán lejátszható összes lehetséges Go-parti becsült száma (a játékfa komplexitása).", en: "Game tree complexity estimate for all possible Go games on 19x19 board." }
         };
 
         const ILL_RUBIK_15X15 = {
@@ -1370,9 +1377,16 @@
             desc: { hu: "Annak az esélye, hogy a történelem összes lottóhúzásának mindegyikén egyetlen szelvénnyel játszva mindet eltaláljuk.", en: "Odds of hitting every single lottery jackpot in history with a single ticket each time." }
         };
 
-        const ILL_CHESS_TOTAL_GAMES_FARAGO = {
+        const ILL_CHESS_50_MOVE_GAMES_FARAGO = {
+            sortVal: 15000.0,
+            title: { hu: "Lehetséges sakkpartik az 50 lépéses szabállyal (Faragó Csaba becslése)", en: "Possible chess games under the 50-move rule (Csaba Faragó's estimate)" },
+            badge: "$\\sim 10^{15000}$",
+            desc: { hu: "A sakkjátékfa mérete, ha a parti az 50 lépéses szabály elérésekor automatikusan döntetlennel ér véget.", en: "Chess game-tree size assuming games end automatically in a draw upon reaching the 50-move rule." }
+        };
+
+        const ILL_CHESS_75_MOVE_GAMES_FARAGO = {
             sortVal: 25000.0,
-            title: { hu: "A lehetséges FIDE sakkpartik száma (Faragó Csaba becslése)", en: "Total valid FIDE chess games (Csaba Faragó's estimate)" },
+            title: { hu: "Lehetséges sakkpartik az 75 lépéses szabállyal (Faragó Csaba becslése)", en: "Possible chess games under the 75-move rule (Csaba Faragó's estimate)" },
             badge: "$\\sim 10^{25000}$",
             desc: { hu: "A FIDE 75 lépéses szabálya szerinti elvi leghosszabb (17 697 féllépéses) partik elágazási fájának teljes mérete, 16 000–17 000 átlagos hosszal és 30–40-es elágazással számolva.", en: "Full game-tree size under FIDE's 75-move rule (17,697 half-moves maximum), estimated with an average length of 16,000–17,000 half-moves and 30–40 branching factor." }
         };
@@ -1559,6 +1573,13 @@
             desc: { hu: "10 a Googol-adikon ($10^{10^{100}}$). Tömör leírásban annyi nullát tartalmaz, amennyi nem férne el a látható univerzumban.", en: "10 raised to the power of Googol ($10^{10^{100}}$). Writing out its zeros would require more digits than particles in the universe." }
         };
 
+        const ILL_GO_GAMES = {
+            sortVal: 1e170,
+            title: { hu: "Lehetséges 19×19-es Go partik száma", en: "Possible 19×19 Go games" },
+            badge: "$10^{10^{170}}$",
+            desc: { hu: "A 19×19-es táblán a szabályok által megengedett összes játszma nagyságrendje superko ismétlési tilalom mellett (Tromp–Taylor becslés).", en: "Order of magnitude of all legal games on a 19×19 board under superko repetition rules (Tromp–Taylor estimate)." }
+        };
+
         const ILL_SKEWES_ONE = {
             sortVal: 34.0,
             title: { hu: "Első Skewes-szám", en: "First Skewes number" },
@@ -1660,12 +1681,12 @@
             { targets: [{ v1: 2, v2: 2, x: 3 }], ...ILL_UUID },
             { targets: [{ v1: 2, v2: 2, x: 3 }], ...ILL_BIOMASS_DNA_BASE_PAIRS },
             { targets: [{ v1: 2, v2: 2, x: 3 }], ...ILL_IPV6 },
+            { targets: [{ v1: 2, v2: 2, x: 3 }], ...ILL_GO_9X9 },
             { targets: [{ v1: 2, v2: 2, x: 3 }], ...ILL_AES_128 },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_ELECTRON_GRAVITY_RATIO },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_CHESS_RANDOM_START },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_PLANCK_TIME },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_CHESS_LEGAL_POSITIONS },
-            { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_CHESS_POSITIONS_UPPER },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_RUBIK_4X4 },
             { targets: [{ v1: 2, v2: 2, x: 4 }], ...ILL_CONJECTURE_COUNTEREXAMPLE },
             { targets: [{ v1: 2, v2: 2, x: 5 }], ...ILL_EARTH_ATOMS_TOTAL },
@@ -1684,7 +1705,7 @@
             { targets: [{ v1: 2, v2: 2, x: 9 }], ...ILL_RUBIK_5X5_SUPERCUBE },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_GOOGOL },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_RUBIK_6X6 },
-            { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_SHANNON_NUMBER },
+            { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_CHESS_SHANNON_NUMBER },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_RSA_512 },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_RUBIK_7X7 },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_GO_19X19 },
@@ -1693,19 +1714,20 @@
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_UNIVERSE_PLANCK_VOL },
             { targets: [{ v1: 2, v2: 2, x: 10 }, { v1: 2, v2: 3, x: 1 }], ...ILL_COSMOLOGICAL_CONSTANT },
 
+            { targets: [{ v1: 2, v2: 3, x: 2 }], ...ILL_CARCASSONNE_GAMES },
             { targets: [{ v1: 2, v2: 3, x: 2 }], ...ILL_RUBIK_8X8 },
             { targets: [{ v1: 2, v2: 3, x: 2 }], ...ILL_RUBIK_9X9 },
             { targets: [{ v1: 2, v2: 3, x: 3 }], ...ILL_DOUBLE64_MIN },
             { targets: [{ v1: 2, v2: 3, x: 3 }], ...ILL_DOUBLE64_MAX },
             { targets: [{ v1: 2, v2: 3, x: 3 }], ...ILL_RSA_1024 },
             { targets: [{ v1: 2, v2: 3, x: 3 }], ...ILL_RUBIK_10X10 },
+            { targets: [{ v1: 2, v2: 3, x: 3 }], ...ILL_GO_ALLIS },
             { targets: [{ v1: 2, v2: 3, x: 4 }], ...ILL_RUBIK_11X11 },
             { targets: [{ v1: 2, v2: 3, x: 5 }], ...ILL_STRING_LANDSCAPE },
             { targets: [{ v1: 2, v2: 3, x: 5 }], ...ILL_RC4_STATE_SPACE },
             { targets: [{ v1: 2, v2: 3, x: 5 }], ...ILL_TEXT_400_CHARS },
             { targets: [{ v1: 2, v2: 3, x: 6 }], ...ILL_RUBIK_13X13 },
             { targets: [{ v1: 2, v2: 3, x: 6 }], ...ILL_RSA_2048 },
-            { targets: [{ v1: 2, v2: 3, x: 7 }], ...ILL_GO_GAMES_NUMBER },
             { targets: [{ v1: 2, v2: 3, x: 8 }], ...ILL_RUBIK_15X15 },
             { targets: [{ v1: 2, v2: 3, x: 10 }], ...ILL_1000_FACTORIAL },
             { targets: [{ v1: 2, v2: 3, x: 10 }], ...ILL_QR_V40 },
@@ -1719,7 +1741,8 @@
             { targets: [{ v1: 2, v2: 3, x: 10 }], ...ILL_RUBIK_34X34 },
             { targets: [{ v1: 2, v2: 3, x: 10 }], ...ILL_O_N_N_1000 },
 
-            { targets: [{ v1: 3, v2: 1, x: 4 }], ...ILL_CHESS_TOTAL_GAMES_FARAGO },
+            { targets: [{ v1: 3, v2: 1, x: 4 }], ...ILL_CHESS_50_MOVE_GAMES_FARAGO },
+            { targets: [{ v1: 3, v2: 1, x: 4 }], ...ILL_CHESS_75_MOVE_GAMES_FARAGO },
             { targets: [{ v1: 3, v2: 1, x: 4 }], ...ILL_HU_LOTTERY_ALL_HISTORY },
             { targets: [{ v1: 3, v2: 1, x: 4 }], ...ILL_RUBIK_49X49 },
             { targets: [{ v1: 3, v2: 1, x: 5 }], ...ILL_KECSKEMET_PERMUTATIONS },
@@ -1750,6 +1773,7 @@
             { targets: [{ v1: 3, v2: 2, x: 3 }], ...ILL_SUMMER_BLIZZARD },
             { targets: [{ v1: 3, v2: 2, x: 5 }], ...ILL_BOLTZMANN_BRAIN },
             { targets: [{ v1: 3, v2: 2, x: 10 }], ...ILL_GOOGOLPLEX },
+            { targets: [{ v1: 3, v2: 2, x: 10 }], ...ILL_GO_GAMES },
 
             { targets: [{ v1: 4, v2: 2, x: 3 }], ...ILL_SKEWES_ONE },
             { targets: [{ v1: 4, v2: 2, x: 10 }], ...ILL_POINCARE },
